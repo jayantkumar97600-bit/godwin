@@ -1,0 +1,18 @@
+[18-Feb-2025 21:00:42 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107
+[20-Feb-2025 15:07:44 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107
+[20-Feb-2025 15:11:43 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107
+[20-Feb-2025 19:39:08 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107
+[21-Feb-2025 01:07:29 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107
+[21-Feb-2025 01:09:56 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107
+[22-Feb-2025 17:38:08 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107
+[22-Feb-2025 18:45:38 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107
+[22-Feb-2025 21:27:41 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107
+[23-Feb-2025 21:42:33 Asia/Kolkata] PHP Notice:  Undefined index: dataBlock in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 34
+[23-Feb-2025 21:42:33 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 39
+[23-Feb-2025 21:50:53 Asia/Kolkata] PHP Notice:  Undefined index: dataBlock in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 34
+[23-Feb-2025 21:50:53 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 39
+[23-Feb-2025 22:06:02 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 39
+[24-Feb-2025 11:32:06 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107
+[25-Feb-2025 09:37:40 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107
+[25-Feb-2025 11:24:40 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107
+[25-Feb-2025 16:47:36 Asia/Kolkata] PHP Notice:  Undefined variable: imageName in /home/bdgpremi/public_html/service.siikkamlottery.in/api/WorkOrder/Submit.php on line 107

@@ -1,0 +1,3444 @@
+2025-02-25 04:34:02 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458041813,
+        "transferId": 12784965,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0.29,
+        "refTransferIds": [
+            12784962
+        ],
+        "gameRoundSeqNo": "5250769588588",
+        "historyId": "5250769588588",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:01",
+        "lastModifyTime": "25-02-2025 00:34:01",
+        "win": 0.29,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": 0.09,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:34:11 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458051343,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:34:11 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458051736,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:36:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458170157,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:36:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458170157,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:37:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458230091,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:37:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458230091,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:38:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458290136,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:38:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458290136,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:39:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458350093,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:39:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458350093,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:40:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458410095,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:40:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458410093,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:41:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458470094,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:41:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458470094,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:42:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458530096,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:42:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458530096,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:43:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458590096,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:43:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458590096,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:44:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458650098,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:44:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458650099,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:45:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458710099,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:45:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458710099,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:46:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458770100,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:46:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458770100,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:47:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458830101,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:47:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458830101,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:48:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458890102,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:48:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458890101,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:49:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458950102,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:49:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740458950102,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:50:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459010104,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:50:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459010104,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:51:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459070105,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:51:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459070105,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:52:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459130106,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:52:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459130106,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:53:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459190107,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:53:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459190107,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:54:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459250111,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:54:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459250109,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:55:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459310113,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:55:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459310113,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:56:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459370115,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:56:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459370114,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:57:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459430114,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:57:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459430113,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:58:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459490119,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:58:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459490119,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:59:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459550119,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 04:59:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459550119,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:00:25 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459610121,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:00:29 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459610121,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:01:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459670121,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:01:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459670121,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:02:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459730124,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:02:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459730124,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:03:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459790127,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:03:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459790127,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:04:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459850125,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:04:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459850125,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:05:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459910126,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:05:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459910127,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:06:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459970128,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:06:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740459970129,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:07:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460030127,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:07:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460030127,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:08:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460090128,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:08:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460090128,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:09:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460150128,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:09:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460150128,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:10:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460210131,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:10:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460210131,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:11:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460270130,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:11:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460270130,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:12:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460330130,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:12:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460330130,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:13:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460390132,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:13:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460390132,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:14:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460450131,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:14:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460450132,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:15:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460510133,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:15:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460510133,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:16:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460570135,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:16:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460570134,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:17:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460630134,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:17:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460630134,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:18:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460690135,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:18:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460690135,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:19:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460750135,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:19:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460750135,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:20:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460810138,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:20:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460810139,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:21:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460870139,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:21:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460870139,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:22:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460930140,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:22:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460930140,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:23:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460990143,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:23:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740460990142,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:24:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461050141,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:24:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461050143,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:25:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461110145,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:25:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461110146,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:26:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461170149,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:26:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461170150,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:27:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461230149,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:27:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461230149,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:28:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461290152,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:28:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461290152,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:29:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461350152,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:29:11 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461350151,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:30:15 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461410155,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:30:15 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461410156,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:31:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461470153,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:31:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461470153,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:32:15 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461530158,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:32:15 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461530158,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:33:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461590162,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:33:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461590161,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:34:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461650158,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:34:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461650157,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:35:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461710159,
+        "transferId": 12784969,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784966
+        ],
+        "gameRoundSeqNo": "5250769588591",
+        "historyId": "5250769588591",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.4,
+        "validBet": 0.4,
+        "netWin": -0.4,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
+2025-02-25 05:35:10 {
+    "action": 10,
+    "parameters": {
+        "action": 10,
+        "ts": 1740461710160,
+        "transferId": 12784968,
+        "uid": "7408756123",
+        "currency": "RS",
+        "amount": 0,
+        "refTransferIds": [
+            12784967
+        ],
+        "gameRoundSeqNo": "5250769588592",
+        "historyId": "5250769588592",
+        "reportDate": "25-02-2025",
+        "gameDate": "25-02-2025 00:34:11",
+        "lastModifyTime": "25-02-2025 00:34:11",
+        "win": 0,
+        "bet": 0.2,
+        "validBet": 0.2,
+        "netWin": -0.2,
+        "tax": 0,
+        "commission": 0,
+        "roundClosed": true,
+        "gType": 9,
+        "mType": 9023
+    }
+}
